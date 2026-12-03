@@ -1,5 +1,12 @@
 @import "tailwindcss";
 
-body {
-  font-family: var(--font-outfit), sans-serif;
+@theme {
+  --color-forest: #174b2a;
+  --color-deep-forest: #103c23;
+  --color-green: #2f7040;
+  --color-leaf: #88c64c;
+  --color-lime: #c4e879;
+  --color-paper: #f7f6ef;
+  --color-ink: #193322;
+  --font-sans: var(--font-poppins), Arial, sans-serif;
 }
