@@ -10,3 +10,27 @@
   --color-ink: #193322;
   --font-sans: var(--font-poppins), Arial, sans-serif;
 }
+
+* {
+  scrollbar-color: var(--color-forest) var(--color-paper);
+  scrollbar-width: thin;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-paper);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-forest);
+  border: 2px solid var(--color-paper);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-green);
+}

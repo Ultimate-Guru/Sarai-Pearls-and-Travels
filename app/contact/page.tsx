@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import EnquiryForm from "../components/enquiry-form";
+import FAQSection from "../components/faq-section";
+import LiveMap from "../components/live-map";
 import { FaFacebookF, FaInstagram } from "react-icons/fa6";
 import { FiArrowUpRight, FiMail, FiMapPin, FiPhone, FiStar } from "react-icons/fi";
 
@@ -40,7 +42,7 @@ export default function ContactPage() {
 
       <section className="grid grid-cols-1 items-start gap-9.5 py-17 lg:grid-cols-[minmax(250px,.72fr)_minmax(0,1.28fr)] lg:gap-[clamp(35px,7vw,90px)] lg:py-22.5 mx-auto w-[84%] max-w-277.5 max-[1050px]:w-[88%] max-sm:w-[86%]">
         <aside className="pt-1.75 [&_h2]:m-0 [&_h2]:text-[clamp(43px,5.3vw,67px)] [&_h2]:font-normal [&_h2]:leading-tight [&_h2]:tracking-[-.055em] [&_h2]:text-forest [&_h2_em]:font-normal [&_h2_em]:text-green">
-          <p className="mb-6 flex items-center gap-2.5 text-[11px] font-bold tracking-[.17em] text-green [&>span]:inline-block [&>span]:h-px [&>span]:w-5.75 [&>span]:bg-leaf"><span /> GET IN TOUCH</p>
+          <p className="mb-6 flex items-center gap-2.5 text-xs font-bold tracking-[.17em] text-green [&>span]:inline-block [&>span]:h-px [&>span]:w-5.75 [&>span]:bg-leaf"><span /> GET IN TOUCH</p>
           <h2>Start with<br /><em>a hello.</em></h2>
           <p className="mt-4.5 mb-5 text-base leading-[1.85] text-[#59685d]">
             Have a question or ready to plan? <br /> Reach out to our team using the details below, or send a trip enquiry.
@@ -94,22 +96,28 @@ export default function ContactPage() {
           </div>
         </aside>
 
-        <section className="border border-[#e1e6dc] bg-white">
-          <div className="flex items-center justify-between gap-5 border-b border-[#e7eae3] px-7 pb-5 pt-6.25 max-sm:px-4.75 [&_h2]:m-0 [&_h2]:text-[clamp(24px,3vw,33px)] [&_h2]:font-normal [&_h2]:tracking-tight [&_h2]:text-forest">
-            <div>
-              <p className="mb-6 flex items-center gap-2.5 text-[11px] font-bold tracking-[.17em] text-green [&>span]:inline-block [&>span]:h-px [&>span]:w-5.75 [&>span]:bg-leaf">
-                <span /> YOUR TRIP STARTS HERE
-              </p>
-              <h2>Tell us about your plans.</h2>
+        <div className="space-y-8">
+          <LiveMap compact />
+
+          <section className="border border-[#e1e6dc] bg-white">
+            <div className="flex items-center justify-between gap-5 border-b border-[#e7eae3] px-7 pb-5 pt-6.25 max-sm:px-4.75 [&_h2]:m-0 [&_h2]:text-[clamp(24px,3vw,33px)] [&_h2]:font-normal [&_h2]:tracking-tight [&_h2]:text-forest">
+              <div>
+                <p className="mb-6 flex items-center gap-2.5 text-xs font-bold tracking-[.17em] text-green [&>span]:inline-block [&>span]:h-px [&>span]:w-5.75 [&>span]:bg-leaf">
+                  <span /> YOUR TRIP STARTS HERE
+                </p>
+                <h2>Tell us about your plans.</h2>
+              </div>
+              <FiStar className="size-6 text-leaf" aria-hidden="true" />
             </div>
-            <FiStar className="size-6 text-leaf" aria-hidden="true" />
-          </div>
-          <p className="m-0 px-7 pt-5 text-[15px] leading-relaxed text-[#667368] max-sm:px-4.75">
-            Share as much or as little as you know. When you send the form, your enquiry will open in WhatsApp so our team can get back to you.
-          </p>
-          <EnquiryForm />
-        </section>
+            <p className="m-0 px-7 pt-5 text-[15px] leading-relaxed text-[#667368] max-sm:px-4.75">
+              Share as much or as little as you know. When you send the form, your enquiry will open in WhatsApp so our team can get back to you.
+            </p>
+            <EnquiryForm />
+          </section>
+        </div>
       </section>
+
+      <FAQSection page="contact" />
     </main>
   );
 }
