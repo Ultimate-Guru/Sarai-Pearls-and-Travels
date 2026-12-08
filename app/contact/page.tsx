@@ -4,6 +4,7 @@ import Link from "next/link";
 import EnquiryForm from "../components/enquiry-form";
 import FAQSection from "../components/faq-section";
 import LiveMap from "../components/live-map";
+import ScrollRevealSection from "../components/scroll-reveal-section";
 import { FaFacebookF, FaInstagram } from "react-icons/fa6";
 import { FiArrowUpRight, FiMail, FiMapPin, FiPhone, FiStar } from "react-icons/fi";
 
@@ -22,7 +23,7 @@ const phoneNumbers = [
 export default function ContactPage() {
   return (
     <main>
-      <section className="relative flex min-h-110 items-center overflow-hidden bg-[#24402e] text-[#fffef4] before:absolute before:inset-0 before:z-10 before:bg-[linear-gradient(90deg,rgba(14,35,22,.79),rgba(19,40,27,.46)_58%,rgba(19,40,27,.12))] before:content-[''] max-sm:min-h-101.25">
+      <ScrollRevealSection className="relative flex min-h-110 items-center overflow-hidden bg-[#24402e] text-[#fffef4] before:absolute before:inset-0 before:z-10 before:bg-[linear-gradient(90deg,rgba(14,35,22,.79),rgba(19,40,27,.46)_58%,rgba(19,40,27,.12))] before:content-[''] max-sm:min-h-101.25">
 
         <Image
           src="/hero_img.avif"
@@ -38,9 +39,9 @@ export default function ContactPage() {
           <h1>Have somewhere<br />in mind? <em>Let&apos;s talk.</em></h1>
           <p>Tell us a little about your plans. We&apos;ll help you figure out the next step and get your journey moving.</p>
         </div>
-      </section>
+      </ScrollRevealSection>
 
-      <section className="grid grid-cols-1 items-start gap-9.5 py-17 lg:grid-cols-[minmax(250px,.72fr)_minmax(0,1.28fr)] lg:gap-[clamp(35px,7vw,90px)] lg:py-22.5 mx-auto w-[84%] max-w-277.5 max-[1050px]:w-[88%] max-sm:w-[86%]">
+      <ScrollRevealSection className="grid grid-cols-1 items-start gap-9.5 py-17 lg:grid-cols-[minmax(250px,.72fr)_minmax(0,1.28fr)] lg:gap-[clamp(35px,7vw,90px)] lg:py-22.5 mx-auto w-[84%] max-w-277.5 max-[1050px]:w-[88%] max-sm:w-[86%]">
         <aside className="pt-1.75 [&_h2]:m-0 [&_h2]:text-[clamp(43px,5.3vw,67px)] [&_h2]:font-normal [&_h2]:leading-tight [&_h2]:tracking-[-.055em] [&_h2]:text-forest [&_h2_em]:font-normal [&_h2_em]:text-green">
           <p className="mb-6 flex items-center gap-2.5 text-xs font-bold tracking-[.17em] text-green [&>span]:inline-block [&>span]:h-px [&>span]:w-5.75 [&>span]:bg-leaf"><span /> GET IN TOUCH</p>
           <h2>Start with<br /><em>a hello.</em></h2>
@@ -115,7 +116,7 @@ export default function ContactPage() {
             <EnquiryForm />
           </section>
         </div>
-      </section>
+      </ScrollRevealSection>
 
       <FAQSection page="contact" />
     </main>

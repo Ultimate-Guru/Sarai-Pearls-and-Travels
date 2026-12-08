@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import FAQSection from "../components/faq-section";
+import ScrollRevealSection from "../components/scroll-reveal-section";
 import {
   FiArrowUpRight,
   FiCompass,
@@ -105,16 +106,16 @@ const destinations = [
 export default function ServicesPage() {
   return (
     <main>
-      <section className="relative flex min-h-110 items-center overflow-hidden bg-[#24402e] bg-cover bg-center text-[#fffef4] before:absolute before:inset-0 before:bg-[linear-gradient(90deg,rgba(14,35,22,.79),rgba(19,40,27,.46)_58%,rgba(19,40,27,.12))] before:content-[''] max-sm:min-h-101.25 bg-[url('https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=2000&q=85')]">
+      <ScrollRevealSection className="relative flex min-h-110 items-center overflow-hidden bg-[#24402e] bg-cover bg-center text-[#fffef4] before:absolute before:inset-0 before:bg-[linear-gradient(90deg,rgba(14,35,22,.79),rgba(19,40,27,.46)_58%,rgba(19,40,27,.12))] before:content-[''] max-sm:min-h-101.25 bg-[url('https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=2000&q=85')]">
         <div className="relative z-10 mx-auto w-[84%] max-w-277.5 py-18.75 max-sm:w-[86%] max-sm:py-15.75 [&_h1]:m-0 [&_h1]:text-[clamp(47px,7vw,88px)] [&_h1]:font-normal [&_h1]:leading-[.98] [&_h1]:tracking-[-.055em] [&_h1_em]:font-normal [&_h1_em]:text-lime [&_p:not(.eyebrow)]:mt-6 [&_p:not(.eyebrow)]:max-w-150 [&_p:not(.eyebrow)]:text-lg [&_p:not(.eyebrow)]:leading-[1.75] [&_p:not(.eyebrow)]:text-white/90 [&_.button]:mt-6.5">
           <p className="mb-6 flex items-center gap-2.5 text-[11px] font-bold tracking-[.17em] [&>span]:inline-block [&>span]:h-px [&>span]:w-5.75 [&>span]:bg-leaf text-white/80"><span /> A LITTLE HELP GOES A LONG WAY</p>
           <h1>All the details.<br /><em>One travel partner.</em></h1>
           <p>From visa guidance and flight bookings to hotels and holidays, get practical help for the journey ahead.</p>
           <Link className="inline-flex items-center justify-center gap-3 rounded-md bg-lime px-5 py-4 mt-6 text-sm font-semibold text-deep-forest transition-colors hover:bg-[#d4ef98]" href="/contact">Ask us about your trip <FiArrowUpRight aria-hidden="true" /></Link>
         </div>
-      </section>
+      </ScrollRevealSection>
 
-      <section className="mx-auto w-[84%] max-w-277.5 py-24 max-sm:w-[86%] max-sm:py-18 max-[1050px]:w-[88%]">
+      <ScrollRevealSection className="mx-auto w-[84%] max-w-277.5 py-24 max-sm:w-[86%] max-sm:py-18 max-[1050px]:w-[88%]">
         <div className="flex items-end justify-between gap-8.75 max-sm:block [&_h2]:m-0 [&_h2]:text-[clamp(38px,4.7vw,59px)] [&_h2]:font-normal [&_h2]:leading-tight [&_h2]:tracking-[-.055em] [&_h2]:text-forest [&_h2_em]:font-normal [&_h2_em]:text-green [&_p:not(.eyebrow)]:text-[15px] [&_p:not(.eyebrow)]:leading-[1.8] [&_p:not(.eyebrow)]:text-[#737d74] max-sm:[&_h2]:text-[clamp(42px,10vw,57px)]">
           <div>
             <p className="mb-6 flex items-center gap-2.5 text-[11px] font-bold tracking-[.17em] text-green [&>span]:inline-block [&>span]:h-px [&>span]:w-5.75 [&>span]:bg-leaf"><span /> HOW WE CAN HELP</p>
@@ -133,9 +134,9 @@ export default function ServicesPage() {
           ))}
         </div>
         <p className="mt-5 flex items-center gap-2 text-[13px] font-semibold text-[#69756c]"><span className="size-2 shrink-0 rounded-full bg-leaf" /> Visa decisions are made by the relevant authorities. We provide assistance with the application process, not a guarantee of approval.</p>
-      </section>
+      </ScrollRevealSection>
 
-      <section className="py-28.25 max-sm:py-19.25 pt-14 mx-auto w-[84%] max-w-277.5 max-[1050px]:w-[88%] max-sm:w-[86%]" id="packages">
+      <ScrollRevealSection className="py-28.25 max-sm:py-19.25 pt-14 mx-auto w-[84%] max-w-277.5 max-[1050px]:w-[88%] max-sm:w-[86%]" id="packages">
         <div className="flex items-end justify-between gap-8.75 max-sm:block [&_h2]:m-0 [&_h2]:text-[clamp(38px,4.7vw,59px)] [&_h2]:font-normal [&_h2]:leading-tight [&_h2]:tracking-[-.055em] [&_h2]:text-forest [&_h2_em]:font-normal [&_h2_em]:text-green [&_p:not(.eyebrow)]:text-[15px] [&_p:not(.eyebrow)]:leading-[1.8] [&_p:not(.eyebrow)]:text-[#737d74] max-sm:[&_h2]:text-[clamp(42px,10vw,57px)]">
           <div>
             <p className="mb-6 flex items-center gap-2.5 text-[11px] font-bold tracking-[.17em] text-green [&>span]:inline-block [&>span]:h-px [&>span]:w-5.75 [&>span]:bg-leaf"><span /> IDEAS FOR YOUR NEXT GETAWAY</p>
@@ -156,16 +157,16 @@ export default function ServicesPage() {
             </Link>
           ))}
         </div>
-      </section>
+      </ScrollRevealSection>
 
       <FAQSection page="services" />
 
-      <section className="bg-forest text-white">
+      <ScrollRevealSection className="bg-forest text-white">
         <div className="mx-auto flex min-h-72.5 w-[84%] max-w-277.5 items-center justify-between gap-9 py-13.75 max-sm:w-[86%] max-sm:min-h-67.5 max-sm:flex-col max-sm:items-start max-sm:justify-center [&_h2]:text-[clamp(42px,5.2vw,65px)] [&_h2]:font-normal [&_h2]:leading-none [&_h2]:tracking-tighter [&_h2_em]:font-normal [&_h2_em]:text-lime">
           <div><p className="mb-6 flex items-center gap-2.5 text-[11px] font-bold tracking-[.17em] [&>span]:inline-block [&>span]:h-px [&>span]:w-5.75 [&>span]:bg-leaf text-white/80"><span /> TELL US WHAT YOU HAVE IN MIND</p><h2>Let&apos;s plan a trip<br /><em>that feels like yours.</em></h2></div>
           <Link className="inline-flex min-h-12.5 items-center justify-center gap-3 rounded-md bg-lime px-5 text-sm font-semibold text-deep-forest transition-colors hover:bg-[#d4ef98] " href="/contact">Start planning <FiArrowUpRight aria-hidden="true" /></Link>
         </div>
-      </section>
+      </ScrollRevealSection>
     </main>
   );
 }

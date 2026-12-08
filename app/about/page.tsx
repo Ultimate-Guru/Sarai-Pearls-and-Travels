@@ -3,6 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { FiArrowUpRight } from "react-icons/fi";
 import FAQSection from "../components/faq-section";
+import ScrollRevealSection from "../components/scroll-reveal-section";
 
 export const metadata: Metadata = {
   title: "About Sarai Pearls | Travel with care",
@@ -60,7 +61,7 @@ const values = [
 export default function AboutPage() {
   return (
     <main>
-      <section className="relative flex min-h-110 items-center overflow-hidden bg-[#24402e] text-[#fffef4] before:absolute before:inset-0 before:z-10 before:bg-[linear-gradient(90deg,rgba(14,35,22,.79),rgba(19,40,27,.46)_58%,rgba(19,40,27,.12))] before:content-[''] max-sm:min-h-101.25">
+      <ScrollRevealSection className="relative flex min-h-110 items-center overflow-hidden bg-[#24402e] text-[#fffef4] before:absolute before:inset-0 before:z-10 before:bg-[linear-gradient(90deg,rgba(14,35,22,.79),rgba(19,40,27,.46)_58%,rgba(19,40,27,.12))] before:content-[''] max-sm:min-h-101.25">
 
         <Image
           src="/about_img.avif"
@@ -74,9 +75,9 @@ export default function AboutPage() {
           <h1>Travel feels better<br />when you&apos;re <em>in good hands.</em></h1>
           <p>We&apos;re Sarai Pearls Travels &amp; Tours, a Lagos-based travel agency helping people plan trips with care, clarity and personal support.</p>
         </div>
-      </section>
+      </ScrollRevealSection>
 
-      <section className="py-24.5 max-sm:py-17.5 mx-auto w-[84%] max-w-277.5 max-[1050px]:w-[88%] max-sm:w-[86%]">
+      <ScrollRevealSection className="py-24.5 max-sm:py-17.5 mx-auto w-[84%] max-w-277.5 max-[1050px]:w-[88%] max-sm:w-[86%]">
         <div className="flex items-center gap-3 text-xs font-semibold tracking-[.12em] text-[#788177]"><span className="text-[11px] text-green">01</span> A LITTLE ABOUT US</div>
         <div className="mt-8.5 grid grid-cols-1 items-start gap-5.75 md:grid-cols-[1fr_.85fr] md:gap-[11%] max-sm:mt-6.5 [&_h2]:m-0 [&_h2]:text-[clamp(43px,5.3vw,67px)] [&_h2]:font-normal [&_h2]:leading-tight [&_h2]:tracking-[-.055em] [&_h2]:text-forest [&_h2_em]:font-normal [&_h2_em]:text-green [&_p]:mb-5 [&_p]:text-base [&_p]:leading-[1.85] [&_p]:text-[#59685d]">
           <h2>Every trip begins<br />with <em>a conversation.</em></h2>
@@ -92,9 +93,9 @@ export default function AboutPage() {
             </Link>
           </div>
         </div>
-      </section>
+      </ScrollRevealSection>
 
-      <section className="bg-paper py-22.5 max-sm:py-17.5">
+      <ScrollRevealSection className="bg-paper py-22.5 max-sm:py-17.5">
         <div className="mx-auto w-[84%] max-w-277.5 max-[1050px]:w-[88%] max-sm:w-[86%]">
           <div className="flex items-end justify-between gap-8.75 max-sm:block [&_h2]:m-0 [&_h2]:text-[clamp(38px,4.7vw,59px)] [&_h2]:font-normal [&_h2]:leading-tight [&_h2]:tracking-[-.055em] [&_h2]:text-forest [&_h2_em]:font-normal [&_h2_em]:text-green [&_p:not(.eyebrow)]:text-[15px] [&_p:not(.eyebrow)]:leading-[1.8] [&_p:not(.eyebrow)]:text-[#737d74] max-sm:[&_h2]:text-[clamp(42px,10vw,57px)]">
             <div>
@@ -113,9 +114,9 @@ export default function AboutPage() {
             ))}
           </div>
         </div>
-      </section>
+      </ScrollRevealSection>
 
-      <section className="scroll-mt-6 py-25 max-sm:py-18 mx-auto w-[84%] max-w-277.5 max-[1050px]:w-[88%] max-sm:w-[86%]" id="testimonials">
+      <ScrollRevealSection className="scroll-mt-6 py-25 max-sm:py-18 mx-auto w-[84%] max-w-277.5 max-[1050px]:w-[88%] max-sm:w-[86%]" id="testimonials">
         <div className="flex items-end justify-between gap-8.75 max-sm:block [&_h2]:m-0 [&_h2]:text-[clamp(38px,4.7vw,59px)] [&_h2]:font-normal [&_h2]:leading-tight [&_h2]:tracking-[-.055em] [&_h2]:text-forest [&_h2_em]:font-normal [&_h2_em]:text-green [&_p:not(.eyebrow)]:text-[15px] [&_p:not(.eyebrow)]:leading-[1.8] [&_p:not(.eyebrow)]:text-[#737d74] max-sm:[&_h2]:text-[clamp(42px,10vw,57px)]">
           <div>
             <p className="mb-6 flex items-center gap-2.5 text-[11px] font-bold tracking-[.17em] text-green [&>span]:inline-block [&>span]:h-px [&>span]:w-5.75 [&>span]:bg-leaf"><span /> KIND WORDS FROM OUR CUSTOMERS</p>
@@ -155,11 +156,11 @@ export default function AboutPage() {
             See all Google reviews <FiArrowUpRight aria-hidden="true" />
           </a>
         </div>
-      </section>
+      </ScrollRevealSection>
 
       <FAQSection page="about" />
 
-      <section className="bg-forest text-white">
+      <ScrollRevealSection className="bg-forest text-white">
         <div className="mx-auto flex min-h-75 w-[84%] max-w-277.5 items-center justify-between gap-9 py-13.75 max-sm:w-[86%] max-sm:min-h-67.5 max-sm:flex-col max-sm:items-start max-sm:justify-center [&_h2]:text-[clamp(42px,5.2vw,65px)] [&_h2]:font-normal [&_h2]:leading-none [&_h2]:tracking-tighter [&_h2_em]:font-normal [&_h2_em]:text-lime">
           <div>
             <p className="mb-6 flex items-center gap-2.5 text-[11px] font-bold tracking-[.17em] [&>span]:inline-block [&>span]:h-px [&>span]:w-5.75 text-white/80 [&>span]:bg-lime"><span /> LET&apos;S GET YOU THERE</p>
@@ -167,7 +168,7 @@ export default function AboutPage() {
           </div>
           <Link className="inline-flex min-h-12.5 items-center justify-center gap-3 rounded-md bg-lime px-5 text-sm font-semibold text-deep-forest transition-colors hover:bg-[#d4ef98]" href="/contact">Talk to our team <FiArrowUpRight aria-hidden="true" /></Link>
         </div>
-      </section>
+      </ScrollRevealSection>
     </main>
   );
 }
