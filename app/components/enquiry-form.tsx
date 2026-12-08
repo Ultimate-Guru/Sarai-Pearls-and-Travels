@@ -1,6 +1,6 @@
 "use client";
 
-import type { FormEvent } from "react";
+import { useEffect, useRef, type FormEvent } from "react";
 import { FiArrowUpRight } from "react-icons/fi";
 
 const services = [
@@ -36,9 +36,21 @@ const fields = [
 ] as const;
 
 export default function EnquiryForm() {
+  const travelDateInput = useRef<HTMLInputElement>(null);
+
+  useEffect(() => {
+    const date = new Date();
+    const month = String(date.getMonth() + 1).padStart(2, "0");
+    const day = String(date.getDate()).padStart(2, "0");
+    if (travelDateInput.current) {
+      travelDateInput.current.min = `${date.getFullYear()}-${month}-${day}`;
+    }
+  }, []);
+
   function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
-    const formData = new FormData(event.currentTarget);
+    const form = event.currentTarget;
+    const formData = new FormData(form);
     const details = fields
       .map(([name, label]) => {
         const value = formData.get(name)?.toString().trim();
@@ -56,25 +68,26 @@ export default function EnquiryForm() {
       "_blank",
       "noopener,noreferrer",
     );
+    form.reset();
   }
 
   return (
     <form className="p-7 max-sm:p-5 [&_label]:flex [&_label]:min-w-0 [&_label]:flex-col [&_label]:gap-1.75 [&_label]:text-[13px] [&_label]:font-semibold [&_label]:text-[#4c5c50] [&_label>span]:text-[#9a5540] [&_input]:min-h-12 [&_input]:w-full [&_input]:rounded-xs [&_input]:border [&_input]:border-[#e4e8df] [&_input]:bg-[#fffefa] [&_input]:px-3 [&_input]:text-sm [&_input]:font-normal [&_input]:text-ink [&_input]:outline-hidden [&_input]:transition [&_input]:focus:border-[#85b860] [&_input]:focus:ring-4 [&_input]:focus:ring-lime/15 [&_select]:min-h-12 [&_select]:w-full [&_select]:rounded-xs [&_select]:border [&_select]:border-[#e4e8df] [&_select]:bg-[#fffefa] [&_select]:px-3 [&_select]:text-sm [&_select]:text-ink [&_textarea]:min-h-18.25 [&_textarea]:w-full [&_textarea]:resize-y [&_textarea]:rounded-xs [&_textarea]:border [&_textarea]:border-[#e4e8df] [&_textarea]:bg-[#fffefa] [&_textarea]:p-3 [&_textarea]:text-sm [&_textarea]:text-ink [&_textarea]:outline-hidden [&_textarea]:focus:border-[#85b860]" onSubmit={handleSubmit}>
       <div className="grid grid-cols-2 gap-x-3.5 gap-y-4 max-sm:gap-x-2.5 max-sm:gap-y-3.5">
         <label>
-          Full name 
+          Full name
           <input autoComplete="name" type="text" name="fullName" placeholder="Full name" required />
         </label>
         <label>
-          Email address 
+          Email address
           <input autoComplete="email" name="email" placeholder="you@example.com" required type="email" />
         </label>
         <label>
-          Phone / WhatsApp 
+          Phone / WhatsApp
           <input autoComplete="tel" name="phone" placeholder="Phone Number" required type="tel" />
         </label>
         <label>
-          Service required 
+          Service required
           <select defaultValue="" name="service" required>
             <option disabled value="">Choose a service</option>
             {services.map((service) => <option key={service}>{service}</option>)}
@@ -90,7 +103,7 @@ export default function EnquiryForm() {
         </label>
         <label>
           Intended travel date
-          <input name="travelDate" type="date" />
+          <input ref={travelDateInput} name="travelDate" type="date" />
         </label>
         <label>
           Return date

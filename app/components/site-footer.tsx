@@ -48,7 +48,7 @@ export default function SiteFooter() {
             <FaInstagram aria-hidden="true" /> Instagram <FiArrowUpRight aria-hidden="true" />
           </Link>
 
-          <Link className={linkClass} href="https://facebook.com/saraipearls_travels" target="_blank" rel="noreferrer">
+          <Link className={linkClass} href="https://facebook.com/saraipearlstravelsandtours" target="_blank" rel="noreferrer">
             <FaFacebookF aria-hidden="true" /> Facebook <FiArrowUpRight aria-hidden="true" />
           </Link>
 

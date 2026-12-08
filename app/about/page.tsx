@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
-import { FcGoogle } from "react-icons/fc";
 import { FiArrowUpRight } from "react-icons/fi";
 import FAQSection from "../components/faq-section";
 
@@ -14,26 +13,29 @@ const reviews = [
   {
     name: "TA Masters Crib Channelo",
     location: "Lagos, Nigeria",
-    initials: "T",
+    image: "/TaMaster.jpeg",
     text: "Excellent, fast and exceptional service. I got my canada visa for 10 years in under 3 weeks. Please keep up the good work. thanks",
   },
   {
     name: "Florence Olukoya",
     location: "Canada",
-    initials: "F",
-    text: "I have been a client of Sarai Pearls for over three years and have found them to be reliable, helpful, and effective at securing visa approvals. They have maintained a perfect track record with Canadian visa applications for every client I have referred to them, with no rejections to date.",
+    image: "/florence.jpeg",
+    text: [
+      "I have been a client of Sarai Pearls for over three years and have found them to be reliable, helpful, and effective at securing visa approvals.",
+      "They have maintained a perfect track record with Canadian visa applications for every client I have referred to them, with no rejections to date.",
+    ]
   },
   {
     name: "Debbie Nefo",
     location: "Lagos, Nigeria",
-    initials: "D",
+    image: "/debbie.jpeg",
     text: "Swift response, the customer service i received was amazing and their follow up team is 💯👍👏. Weldone ma and God will continue to elevate your business. Amen"
   },
   {
-    name: "GNX Official",
+    name: "Jonathan Yisa",
     location: "Lagos, Nigeria",
-    initials: "G",
-    text: "I thank you very much sarai pearls for everything, enjoyed my stay in UK, keep up the good work",
+    image: "/jonathan.jpeg",
+    text: "Thanks to Sarai Pearls, I enjoyed their service, WONDERFUL SERVICE, I recommend them to anyone that wants to travel abroad.",
   },
 ];
 
@@ -86,7 +88,7 @@ export default function AboutPage() {
               Whether you&apos;re visiting family, travelling for work, celebrating something special or taking a well-earned break, we&apos;ll listen to your plans and help you take the next steps.
             </p>
             <Link className="inline-flex min-h-10 items-center justify-center gap-2 rounded-full bg-lime border border-[#dfe5db] px-4 py-2 text-sm font-semibold text-green transition-colors hover:border-lime hover:bg-[#f5f8ee]" href="/services">
-              See how we can help <FiArrowUpRight aria-hidden="true"/>
+              See how we can help <FiArrowUpRight aria-hidden="true" />
             </Link>
           </div>
         </div>
@@ -121,20 +123,37 @@ export default function AboutPage() {
           </div>
           <p className="mb-1 max-w-62.5 text-[15px] leading-[1.8] text-[#737d74] max-sm:mt-4.25">A selection of the Google feedback shared with us by our customers.</p>
         </div>
-        <div className="mt-10.5 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3 max-sm:mt-7">
+        <div className="mt-10.5 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4 max-sm:mt-7">
           {reviews.map((review) => (
             <article className="flex min-h-65 flex-col rounded-md border border-[#e3e7df] bg-white p-5.25 shadow-xs max-sm:min-h-55 max-sm:p-4.75 [&_strong]:block [&_strong]:text-sm [&_strong]:font-semibold [&_small]:mt-0.75 [&_small]:block [&_small]:text-xs [&_small]:text-[#78837a]" key={review.name}>
-              <div className="flex items-center gap-2.75">
-                <span className="grid size-8.75 place-items-center rounded-full border border-[#e7e9e5]"><FcGoogle className="size-6" aria-hidden="true" /></span>
-                <span><strong>Google</strong><small>Google review</small></span>
+              <div className="flex min-h-14 items-center gap-2.75">
+                <Image
+                  src={review.image}
+                  alt={review.name}
+                  width={37}
+                  height={37}
+                  className="size-9.25 shrink-0 rounded-full object-cover"
+                />
+                <span className="min-w-0">
+                  <strong>{review.name}</strong>
+                  <small>{review.location}</small>
+                </span>
               </div>
-              <blockquote className="my-5.5 text-[17px] leading-relaxed text-[#45554a]">{review.text}</blockquote>
-              <div className="mt-auto flex items-center gap-2.75 border-t border-[#edf0ea] pt-3.75">
-                <span className="grid size-9.25 shrink-0 place-items-center rounded-full bg-[#eaf0e2] text-forest" aria-hidden="true">{review.initials}</span>
-                <span><strong>{review.name}</strong><small>{review.location}</small></span>
-              </div>
+              <blockquote className="mt-5.5 whitespace-pre-line text-sm leading-relaxed text-[#45554a]">
+                {Array.isArray(review.text) ? review.text.join("\n") : review.text}
+              </blockquote>
             </article>
           ))}
+        </div>
+        <div className="mt-8 flex justify-center">
+          <a
+            href="https://maps.app.goo.gl/pKJbXgEGD3rvqJ9y8"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border border-[#dfe5db] bg-lime px-5 py-2 text-sm font-semibold text-green transition-colors hover:border-lime hover:bg-[#f5f8ee]"
+          >
+            See all Google reviews <FiArrowUpRight aria-hidden="true" />
+          </a>
         </div>
       </section>
 

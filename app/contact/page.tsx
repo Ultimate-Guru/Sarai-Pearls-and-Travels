@@ -89,7 +89,7 @@ export default function ContactPage() {
             </Link>
             <Link
               className="inline-flex min-h-10 items-center gap-2 rounded-full border border-[#dfe5db] px-3 py-2 transition-colors hover:bg-[#f5f8ee] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-green"
-              href="https://facebook.com/saraipearls_travels" target="_blank"
+              href="https://facebook.com/saraipearlstravelsandtours" target="_blank"
               rel="noreferrer">
               <FaFacebookF aria-hidden="true" />Facebook <FiArrowUpRight aria-hidden="true" />
             </Link>
