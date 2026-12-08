@@ -1,4 +1,5 @@
 import { FiPlus } from "react-icons/fi";
+import ScrollRevealSection from "./scroll-reveal-section";
 
 type FaqGroup = {
   category: string;
@@ -138,7 +139,7 @@ type FaqPage = keyof typeof faqGroups;
 
 export default function FAQSection({ page }: { page: FaqPage }) {
   return (
-    <section
+    <ScrollRevealSection
       className="bg-paper py-20 max-sm:py-16"
       aria-labelledby={`${page}-faq-heading`}
     >
@@ -182,6 +183,6 @@ export default function FAQSection({ page }: { page: FaqPage }) {
           ))}
         </div>
       </div>
-    </section>
+    </ScrollRevealSection>
   );
 }
