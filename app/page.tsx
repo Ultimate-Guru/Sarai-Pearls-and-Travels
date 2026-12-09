@@ -44,8 +44,19 @@ const highlights = [
 ];
 
 export default function Home() {
+  const websiteJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: "Sarai Pearls Travels & Tours",
+    alternateName: ["Sarai Pearls", "Sarai Pearls Travels"],
+    url: "https://www.saraipearlstravels.com/",
+  };
   return (
     <main>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteJsonLd) }}
+      />
       <ScrollRevealSection className="relative flex min-h-[min(680px,calc(100svh-127px))] items-center overflow-hidden bg-[#25372a] text-[#fffdf2] max-sm:min-h-158.75 max-sm:items-end" id="home">
         <div className="absolute inset-0 scale-[1.015] bg-[linear-gradient(90deg,rgba(13,30,21,.74),rgba(19,40,28,.52)_43%,rgba(23,41,28,.05)),linear-gradient(0deg,rgba(13,28,20,.35),transparent_34%),url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=2200&q=90')] bg-cover bg-center max-sm:bg-[linear-gradient(0deg,rgba(13,30,21,.83),rgba(19,40,28,.47)_55%,rgba(23,41,28,.05)),url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1400&q=85')] max-sm:bg-position-[center,56%_center]" aria-hidden="true" />
         <div className="pointer-events-none absolute inset-0 bg-linear-to-r from-[#142c1d]/20 to-transparent" aria-hidden="true" />

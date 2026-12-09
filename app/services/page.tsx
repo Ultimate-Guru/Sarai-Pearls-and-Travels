@@ -116,16 +116,16 @@ export default function ServicesPage() {
       </ScrollRevealSection>
 
       <ScrollRevealSection className="mx-auto w-[84%] max-w-277.5 py-24 max-sm:w-[86%] max-sm:py-18 max-[1050px]:w-[88%]">
-        <div className="flex items-end justify-between gap-8.75 max-sm:block [&_h2]:m-0 [&_h2]:text-[clamp(38px,4.7vw,59px)] [&_h2]:font-normal [&_h2]:leading-tight [&_h2]:tracking-[-.055em] [&_h2]:text-forest [&_h2_em]:font-normal [&_h2_em]:text-green [&_p:not(.eyebrow)]:text-[15px] [&_p:not(.eyebrow)]:leading-[1.8] [&_p:not(.eyebrow)]:text-[#737d74] max-sm:[&_h2]:text-[clamp(42px,10vw,57px)]">
+        <div className="flex items-end justify-between gap-8.75 max-sm:block [&_h2]:m-0 [&_h2]:text-[clamp(38px,4.7vw,59px)] [&_h2]:font-normal [&_h2]:leading-tight [&_h2]:tracking-[-.055em] [&_h2]:text-forest [&_h2_em]:font-normal [&_h2_em]:text-green [&_p:not(.eyebrow)]:text-[15px] [&_p:not(.eyebrow)]:leading-[1.8] [&_p:not(.eyebrow)]:text-[#737d74] max-sm:[&_h2]:text-[clamp(35px,9vw,48px)]">
           <div>
             <p className="mb-6 flex items-center gap-2.5 text-[11px] font-bold tracking-[.17em] text-green [&>span]:inline-block [&>span]:h-px [&>span]:w-5.75 [&>span]:bg-leaf"><span /> HOW WE CAN HELP</p>
             <h2>Travel support for<br /><em>the whole journey.</em></h2>
           </div>
           <p className="mb-1 max-w-62.5 text-[15px] leading-[1.8] text-[#737d74] max-sm:mt-4.25">Tell us what you need, and we&apos;ll help you understand the next steps. Services and bookings are subject to requirements and availability.</p>
         </div>
-        <div className="grid grid-cols-2 border-l border-t border-[#dfe3d9] sm:grid-cols-2 lg:grid-cols-4 max-sm:mt-7.5 mt-11">
+        <div className="mt-11 grid grid-cols-1 border-l border-t border-[#dfe3d9] max-sm:mt-7.5 sm:grid-cols-2 lg:grid-cols-4">
           {services.map((service) => (
-            <article className="flex min-h-67.5 flex-col items-start border-b border-r border-[#dfe3d9] p-6 transition-colors hover:bg-white [&_h3]:mb-2.5 [&_h3]:mt-6 [&_h3]:text-2xl [&_h3]:font-normal [&_h3]:tracking-tight [&_h3]:text-forest [&_p]:mb-5 [&_p]:text-[15px] [&_p]:leading-[1.7] [&_p]:text-[#717b72]" key={service.number}>
+            <article className="flex min-h-67.5 flex-col items-start border-b border-r border-[#dfe3d9] p-6 transition-colors hover:bg-white max-sm:min-h-0 max-sm:p-5 [&_h3]:mb-2.5 [&_h3]:mt-6 [&_h3]:text-2xl [&_h3]:font-normal [&_h3]:tracking-tight [&_h3]:text-forest [&_p]:mb-5 [&_p]:text-[15px] [&_p]:leading-[1.7] [&_p]:text-[#717b72] max-sm:[&_h3]:text-xl max-sm:[&_p]:text-sm" key={service.number}>
               <div className="flex w-full items-center justify-between text-xs font-semibold tracking-widest text-[#889088]"><span>{service.number} / 08</span><span className="grid size-8.5 place-items-center rounded-full bg-[#e9f0dd] text-green"><service.Icon size={18} aria-hidden="true" /></span></div>
               <h3>{service.title}</h3>
               <p>{service.text}</p>

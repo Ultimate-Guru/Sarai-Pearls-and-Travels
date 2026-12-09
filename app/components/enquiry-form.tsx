@@ -73,7 +73,7 @@ export default function EnquiryForm() {
 
   return (
     <form className="p-7 max-sm:p-5 [&_label]:flex [&_label]:min-w-0 [&_label]:flex-col [&_label]:gap-1.75 [&_label]:text-[13px] [&_label]:font-semibold [&_label]:text-[#4c5c50] [&_label>span]:text-[#9a5540] [&_input]:min-h-12 [&_input]:w-full [&_input]:rounded-xs [&_input]:border [&_input]:border-[#e4e8df] [&_input]:bg-[#fffefa] [&_input]:px-3 [&_input]:text-sm [&_input]:font-normal [&_input]:text-ink [&_input]:outline-hidden [&_input]:transition [&_input]:focus:border-[#85b860] [&_input]:focus:ring-4 [&_input]:focus:ring-lime/15 [&_select]:min-h-12 [&_select]:w-full [&_select]:rounded-xs [&_select]:border [&_select]:border-[#e4e8df] [&_select]:bg-[#fffefa] [&_select]:px-3 [&_select]:text-sm [&_select]:text-ink [&_textarea]:min-h-18.25 [&_textarea]:w-full [&_textarea]:resize-y [&_textarea]:rounded-xs [&_textarea]:border [&_textarea]:border-[#e4e8df] [&_textarea]:bg-[#fffefa] [&_textarea]:p-3 [&_textarea]:text-sm [&_textarea]:text-ink [&_textarea]:outline-hidden [&_textarea]:focus:border-[#85b860]" onSubmit={handleSubmit}>
-      <div className="grid grid-cols-2 gap-x-3.5 gap-y-4 max-sm:gap-x-2.5 max-sm:gap-y-3.5">
+      <div className="grid grid-cols-2 gap-x-3.5 gap-y-4 max-sm:grid-cols-1 max-sm:gap-y-3.5">
         <label>
           Full name
           <input autoComplete="name" type="text" name="fullName" placeholder="Full name" required />

@@ -12,8 +12,24 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-  title: "Sarai Pearls Travels & Tours | Travel with confidence",
-  description: "Plan flights, visa assistance, hotels and holidays with Sarai Pearls Travels & Tours in Lagos, Nigeria.",
+  metadataBase: new URL("https://www.saraipearlstravels.com"),
+  title: {
+    default: "Sarai Pearls Travels & Tours | Travel with confidence",
+    template: "%s | Sarai Pearls Travels & Tours",
+  },
+  description:
+    "Plan flights, visa assistance, hotels and holidays with Sarai Pearls Travels & Tours in Lagos, Nigeria.",
+  icons: {
+    icon: [
+      { url: "/favicon.ico", sizes: "any" },
+      { url: "/favicon-16x16.png", type: "image/png", sizes: "16x16" },
+      { url: "/favicon-32x32.png", type: "image/png", sizes: "32x32" },
+      { url: "/android-chrome-192x192.png", type: "image/png", sizes: "192x192" },
+      { url: "/android-chrome-512x512.png", type: "image/png", sizes: "512x512" },
+    ],
+    apple: [{ url: "/apple-touch-icon.png", sizes: "180x180" }],
+  },
+  manifest: "/site.webmanifest",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
