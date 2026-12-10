@@ -40,7 +40,7 @@ export default function SiteFooter() {
           aria-label="Footer navigation"
           className="flex flex-col items-start gap-1 text-[13px] lg:col-span-3"
         >
-          <strong className="mb-2 text-xs font-semibold tracking-widest text-forest uppercase">
+          <strong className="mb-2 text-sm font-semibold tracking-widest text-forest uppercase">
             Explore
           </strong>
           <Link className={navLinkClass} href="/">
@@ -66,8 +66,8 @@ export default function SiteFooter() {
         </nav>
 
         {/* Contact & social links */}
-        <div className="flex flex-col items-start gap-1.5 text-[13px] lg:col-span-4">
-          <strong className="mb-2 text-xs font-semibold tracking-widest text-forest uppercase">
+        <div className="lg:mx-auto flex flex-col items-start gap-1.5 text-[13px] lg:col-span-4">
+          <strong className="mb-2 text-sm font-semibold tracking-widest text-forest uppercase">
             Come say hello
           </strong>
           <address className="not-italic leading-relaxed text-[#545a55]">
