@@ -44,7 +44,7 @@ export default function SiteHeader() {
             width={220}
             height={180}
             priority
-            className="h-auto w-full object-contain"/>
+            className="h-auto w-full object-contain max-[900px]:translate-x-[-28%]"/>
         </Link>
 
         <nav className="hidden items-center gap-2 min-[901px]:flex" aria-label="Main navigation">

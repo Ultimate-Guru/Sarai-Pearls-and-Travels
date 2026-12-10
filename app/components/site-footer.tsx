@@ -3,73 +3,117 @@ import Link from "next/link";
 import { FaFacebookF, FaInstagram, FaWhatsapp } from "react-icons/fa6";
 import { FiArrowUpRight } from "react-icons/fi";
 
-const linkClass =
-  "inline-flex items-center gap-2 rounded-md py-1.5";
+const navLinkClass =
+  "inline-flex items-center gap-2 rounded-md py-1 text-[#68746a] transition-colors hover:text-[#2f3e32] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-green";
+
+const socialLinkClass =
+  "inline-flex items-center gap-2 rounded-md py-1 text-[#545a55] transition-colors hover:text-[#2f3e32] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-green";
 
 export default function SiteFooter() {
   return (
-    <footer className="bg-[#fffefa]">
-      <div className="mx-auto grid w-[84%] max-w-277.5 grid-cols-2 gap-x-5 gap-y-7 py-10 md:grid-cols-3 md:gap-x-6 lg:flex lg:justify-between lg:gap-8 lg:py-12 max-sm:w-[86%]">
-        
-        <div>
-          <Link className="inline-flex rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-green" href="/" aria-label="Sarai Pearls Travels & Tours home">
+    <footer className="border-t border-[#e1e4dc] bg-[#fffefa]">
+      <div className="mx-auto grid w-full max-w-6xl grid-cols-1 gap-8 px-5 py-10 sm:grid-cols-2 sm:px-8 sm:py-12 lg:grid-cols-12 lg:gap-10 lg:py-14">
+        {/* Brand column */}
+        <div className="sm:col-span-2 lg:col-span-5">
+          <Link
+            href="/"
+            aria-label="Sarai Pearls Travels & Tours home"
+            className="inline-flex rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-green"
+          >
             <Image
               src="/logo_2.png"
               alt="Sarai Pearls Travels & Tours"
               width={300}
               height={200}
-              className="h-auto w-48 object-contain max-sm:w-40" />
+              className="h-auto w-36 object-contain sm:w-44 lg:w-48"
+            />
           </Link>
-          <p className="mt-px text-[13px] leading-relaxed text-[#707b71]">
-            Your journey, our priority.<br />Let&apos;s make every trip memorable.
+          <p className="mt-3 max-w-sm text-[13px] leading-relaxed text-[#707b71]">
+            Your journey, our priority.
+            <br />
+            Let&apos;s make every trip memorable.
           </p>
         </div>
 
-        <div className="flex flex-col items-start pt-2 text-[13px] text-[#68746a]">
-          <strong className="mb-2 text-sm tracking-widest text-forest">EXPLORE</strong>
-          <Link className={linkClass} href="/">Home</Link>
-          <Link className={linkClass} href="/about">About us</Link>
-          <Link className={linkClass} href="/services">Our services</Link>
-          <Link className={linkClass} href="https://maps.app.goo.gl/pKJbXgEGD3rvqJ9y8" target="_blank" rel="noreferrer">
-            Google reviews
-          </Link>
-          <Link className={linkClass} href="/contact">Contact us</Link>
-        </div>
-
-        <div className="flex flex-col items-start gap-1.5 pt-2 text-[13px] text-[#545a55]">
-          <strong className="mb-2 text-sm tracking-widest text-forest">
-            COME SAY HELLO
+        {/* Explore links */}
+        <nav
+          aria-label="Footer navigation"
+          className="flex flex-col items-start gap-1 text-[13px] lg:col-span-3"
+        >
+          <strong className="mb-2 text-xs font-semibold tracking-widest text-forest uppercase">
+            Explore
           </strong>
-          <span className="leading-relaxed">
-            722 Road B Close, House 29<br />Festac Town, Lagos, Nigeria
-          </span>
-
-          <Link className={linkClass} href="https://instagram.com/saraipearls_travels" target="_blank" rel="noreferrer">
-            <FaInstagram aria-hidden="true" /> Instagram <FiArrowUpRight aria-hidden="true" />
+          <Link className={navLinkClass} href="/">
+            Home
           </Link>
-
-          <Link className={linkClass} href="https://facebook.com/saraipearlstravelsandtours" target="_blank" rel="noreferrer">
-            <FaFacebookF aria-hidden="true" /> Facebook <FiArrowUpRight aria-hidden="true" />
+          <Link className={navLinkClass} href="/about">
+            About us
           </Link>
-
-          <Link className={linkClass} href="https://wa.me/2349071124626" target="_blank" rel="noreferrer">
-            <FaWhatsapp aria-hidden="true" /> WhatsApp <FiArrowUpRight aria-hidden="true" />
+          <Link className={navLinkClass} href="/services">
+            Our services
           </Link>
+          <a
+            className={navLinkClass}
+            href="https://maps.app.goo.gl/pKJbXgEGD3rvqJ9y8"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Google reviews <FiArrowUpRight aria-hidden="true" />
+          </a>
+          <Link className={navLinkClass} href="/contact">
+            Contact us
+          </Link>
+        </nav>
+
+        {/* Contact & social links */}
+        <div className="flex flex-col items-start gap-1.5 text-[13px] lg:col-span-4">
+          <strong className="mb-2 text-xs font-semibold tracking-widest text-forest uppercase">
+            Come say hello
+          </strong>
+          <address className="not-italic leading-relaxed text-[#545a55]">
+            722 Road B Close, House 29
+            <br />
+            Festac Town, Lagos, Nigeria
+          </address>
+
+          <a
+            className={socialLinkClass}
+            href="https://instagram.com/saraipearls_travels"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <FaInstagram aria-hidden="true" /> Instagram{" "}
+            <FiArrowUpRight aria-hidden="true" />
+          </a>
+
+          <a
+            className={socialLinkClass}
+            href="https://facebook.com/saraipearlstravelsandtours"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <FaFacebookF aria-hidden="true" /> Facebook{" "}
+            <FiArrowUpRight aria-hidden="true" />
+          </a>
+
+          <a
+            className={socialLinkClass}
+            href="https://wa.me/2349071124626"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <FaWhatsapp aria-hidden="true" /> WhatsApp{" "}
+            <FiArrowUpRight aria-hidden="true" />
+          </a>
         </div>
       </div>
 
-      <div className="flex min-h-12 items-center justify-between border-t border-[#e1e4dc] px-[7%] text-[#545a55] max-sm:gap-2.5 text-xs">
-        <span>&copy; 2026 Sarai Pearls Travels &amp; Tours</span>
-        <p className="inline-flex items-center gap-1">
-          Built by{" "}
-          <Link
-            href="https://oluwatosindaniel.vercel.app/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="font-semibold text-green transition-colors hover:text-forest">
-            Oluwatosin
-          </Link>
-        </p>
+      {/* Bottom bar */}
+      <div className="border-t border-[#e1e4dc]">
+        <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-1 px-5 py-4 text-xs text-[#545a55] sm:flex-row sm:items-center sm:px-8">
+          <span>&copy; 2026 Sarai Pearls Travels &amp; Tours</span>
+          <span>All rights reserved.</span>
+        </div>
       </div>
     </footer>
   );
