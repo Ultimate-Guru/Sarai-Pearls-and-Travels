@@ -34,3 +34,28 @@
 ::-webkit-scrollbar-thumb:hover {
   background: var(--color-green);
 }
+
+.service-marquee-track {
+  animation: service-marquee 28s linear infinite;
+  will-change: transform;
+}
+
+.service-marquee:hover .service-marquee-track,
+.service-marquee:focus-within .service-marquee-track {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .service-marquee-track {
+    animation: none;
+  }
+}
+
+@keyframes service-marquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
